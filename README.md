@@ -23,7 +23,7 @@ I have 5+ years of commercial experience building Rails applications. Most recen
 
 ### 🧪 Side projects
 
-- **AI red-teaming harness** (hackathon, Ruby): a harness that tests AI chatbots for PII leaks, jailbreaks, policy violations and prompt injection. I built the jailbreak module, which covers 10 attack techniques.
+- **[cobi](https://github.com/mickrzywicki/cobi)** (Bash, Go): runs Claude Code agents in parallel, one task per isolated Incus container with its own private git clone. The containers hold no keys or git remotes and can only reach an allowlist of hosts, so an agent cannot push anything. A reviewer agent and a "senior" agent check each task's work. I then test it locally, take it over as staged changes and commit it myself. It includes a Go terminal UI, tmux integration and per-project images with the right language versions.
 - **Home lab**: a Proxmox mini PC running Home Assistant on its own IoT VLAN, an ESP Thread Border Router, and self-hosted Docker services behind a Caddy reverse proxy, monitored with Beszel.
 
 ### 📫 Get in touch
